@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+results/parsed_judgments_*.json
+results/graph_tasks_*.json
+verification/rerun_progress.json
